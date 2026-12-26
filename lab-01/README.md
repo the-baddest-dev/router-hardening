@@ -18,16 +18,16 @@ I tried logging in through the access points, including a Telnet session from a 
 ## Screenshots
 
 ### Password configuration
-![Password configuration](screenshots/configuration.png)
+![Password configuration](images/2.jpeg)
 
 ### Console login test
-![Console login test](screenshots/console-test.png)
+![Console login test](images/3.jpeg)
 
 ### Telnet login test
-![Telnet login test](screenshots/telnet-test.png)
+![Telnet login test](images/4.jpeg)
 
 ### Enable secret in the running configuration
-![Enable secret in running config](screenshots/enable-secret.png)
+![Enable secret in running config](images/1.jpeg)
 
 ## What I Learned
 `enable secret` stores the password as a **hash**, a scrambled value that is not meant to be turned back into the original. `enable password` leaves it readable in the configuration. Always use `enable secret` to protect privileged mode.
